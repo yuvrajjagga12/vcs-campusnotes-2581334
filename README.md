@@ -1,5 +1,12 @@
-\#Campus Notes
-This project demonstrates version control and GitHub collaboration.
+\# Campus Notes
+
+
+
+\## Project Overview
+
+
+
+Campus Notes is a project demonstrating version control and GitHub collaboration.
 
 
 
