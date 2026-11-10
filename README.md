@@ -12,3 +12,15 @@ This project demonstrates version control and GitHub collaboration.
 * Git-based version control.
 * Collaborative development using GitHub.
 
+
+
+\## Usage
+
+
+
+1\. Clone the repository.
+
+2\. Open the project folder.
+
+3\. Read the documentation before contributing.
+
