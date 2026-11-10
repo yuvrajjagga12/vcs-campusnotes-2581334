@@ -31,3 +31,15 @@ Campus Notes is a project demonstrating version control and GitHub collaboration
 
 3\. Read the documentation before contributing.
 
+
+
+\## Setup
+
+
+
+To get started, clone the repository:
+
+
+
+git clone https://github.com/yuvrajjagga12/vcs-campusnotes-2581334.git
+
